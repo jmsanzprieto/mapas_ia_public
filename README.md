@@ -1,6 +1,7 @@
 # App de Sitios de Interés con IA
 
 Aplicación web que utiliza inteligencia artificial (Gemini) para identificar y recomendar sitios turísticos, históricos y culturales cercanos a unas coordenadas geográficas específicas.
+<img width="1219" height="1010" alt="guia" src="https://github.com/user-attachments/assets/fedd4475-c68c-4a70-bf90-0c677dbf1bdd" />
 
 ## Características
 
